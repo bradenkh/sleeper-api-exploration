@@ -1,0 +1,36 @@
+# Week 17 — 2026-12-29 (Tuesday) · CHAMPIONSHIP vs TuR7L3z
+
+Last session: 2026-12-15. **None of the Week 15 recovery moves were made**
+(no transactions since 11-20).
+
+## Results since
+
+| Week | Result | Note |
+|---|---|---|
+| 15 | **Bye** (#1 seed) | Sleeper shows an exhibition score vs TuR7L3z (102.06 vs 170.34); it doesn't count. stalbot8 beat sworthy92; ajolson77 beat HntrRundas. |
+| 16 | **W 100.54 – 94.20 vs stalbot8** (semifinal) | Won by 6.3 despite **London 0.0 (Out, concussion) in the lineup**, Henry 0.4, and Warren 21.3 + Allen 20.0 on the bench. |
+
+TuR7L3z beat ajolson77 144.60–101.48. **Final: me vs TuR7L3z, Week 17.**
+
+## Championship lineup audit (Sleeper projections, league scoring)
+
+As set: **~128 real** (143.5 on paper, but London is **Out, concussion** and starting,
+a certain zero) vs **TuR7L3z ~156**.
+
+## Moves (judgment). Tuesday = waiver window, so claim tonight; priority is worthless now.
+
+| # | Move | Gain |
+|---|---|---|
+| 1 | **Bench London (Out) → start Ladd McConkey** at WR (12.7) | +12.7 vs a zero |
+| 2 | Drop LAR DEF → claim **SF DEF** (12.5 vs PHI; LAR 8.1) | +4.4 |
+| 3 | Move **Kraft (IR, knee)** to an IR slot → claim **Rhamondre Stevenson** (RB, 14.7), start over Breece Hall (9.4) | +5.3 |
+| 4 | Drop Braelon Allen → claim **Sean Tucker** (RB-TB, 15.7 vs LAR; no collision once LAR DEF is gone), start in FLEX over Taylor/Henry | +2 |
+| 5 | Optional: drop Breece Hall → claim **Brock Purdy** (21.7) over Mahomes (19.6) | +2.1 (QB calls are ~60% reliable) |
+
+Lineup after 1–4: QB Mahomes · RB Stevenson, Taylor · WR JSN, McConkey · TE Bowers
+· FLEX Sean Tucker, Odunze · K Reichard · DEF SF = **~155** (≈157 with Purdy) vs
+TuR7L3z ~156. **Roughly a coin flip, up from a clear underdog.**
+
+Earliest locks: Henry plays Thu 12-31 (benched in this plan); Mahomes and McConkey
+Sat 1-2; everything else Sun 1-3 / Mon 1-4. If a claim fails Wednesday, the same
+players are instant free-agent adds Wednesday morning, unless someone else got them.
