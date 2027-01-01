@@ -53,3 +53,9 @@ Still no roster moves made. Changes since Tuesday: **TuR7L3z took SF DEF**;
    the backup; his game is Saturday, so he's locked before London's news.
 
 Projected after: **~162.5 vs TuR7L3z ~167** (both include points already scored).
+
+**Confirmed 1-1 (Braden's screenshot):** Sean Tucker in FLEX, MIN DEF starting,
+Kraft on IR (2 of 3 IR slots used). Every starter is active except London (Questionable).
+Projected **162.5** including Henry's 24.7. Only remaining decision: London.
+His game is Sun 11:00 a.m. (Braden's local time) and Love's is Sun 2:05 p.m., so
+Love is a valid late swap if London is ruled inactive (~9:30 a.m. local).
