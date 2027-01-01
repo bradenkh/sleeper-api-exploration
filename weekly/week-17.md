@@ -34,3 +34,22 @@ TuR7L3z ~156. **Roughly a coin flip, up from a clear underdog.**
 Earliest locks: Henry plays Thu 12-31 (benched in this plan); Mahomes and McConkey
 Sat 1-2; everything else Sun 1-3 / Mon 1-4. If a claim fails Wednesday, the same
 players are instant free-agent adds Wednesday morning, unless someone else got them.
+
+## Friday 1-1 update
+
+**Henry already played (Thu BAL @ CIN): 24.7, in my lineup.** That beat his 11.3
+projection; the Tuesday plan to bench him was never done, and that worked out. Leading
+**24.7 – 17.0** (TuR7L3z's kicker scored 17; he left **Burrow's 32.6 on his bench**).
+
+Still no roster moves made. Changes since Tuesday: **TuR7L3z took SF DEF**;
+**London upgraded to Questionable**; Stevenson now Questionable.
+
+### Revised moves (instant free-agent adds; only BAL/CIN have played)
+
+1. Move **Kraft (IR)** to an IR slot → add **Sean Tucker** (RB-TB, 15.6) → start in FLEX over **Breece Hall** (9.5).
+2. Drop **LAR DEF** (it plays TB, against Tucker) → add **MIN DEF** (8.3 vs NYJ) → start it.
+3. **London (Q, concussion):** keep at WR. Sunday, ~90 min before ATL @ NO: if he's
+   inactive, put **Jeremiyah Love** (11.0, Sunday) in his slot. **Don't** use McConkey as
+   the backup; his game is Saturday, so he's locked before London's news.
+
+Projected after: **~162.5 vs TuR7L3z ~167** (both include points already scored).
